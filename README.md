@@ -6,7 +6,7 @@ Data cleaning and exploratory analysis of a real-world tech layoffs dataset usin
 
 ## Data Source
 
-The raw dataset (`data/layoffs(1).csv`) contains company-level layoff records including company name, location, industry, total laid off, percentage laid off, date, funding stage, country, and funds raised.
+The raw dataset (`data/layoffs_raw.csv`) contains company-level layoff records including company name, location, industry, total laid off, percentage laid off, date, funding stage, country, and funds raised.
 
 The cleaned version (`data/cleaned_layoffs.csv`) is the output after the cleaning process below.
 
